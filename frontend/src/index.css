@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --chat-font-size: 14px;
+  --chat-font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--chat-font-family);
+  font-size: var(--chat-font-size);
+}
+
+.chat-typography {
+  font-family: var(--chat-font-family);
+  font-size: var(--chat-font-size);
+}
+
+/* Custom sleek scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}

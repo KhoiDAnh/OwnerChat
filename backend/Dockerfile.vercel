@@ -1,0 +1,19 @@
+FROM node:22-alpine
+
+WORKDIR /app
+
+COPY package*.json babel.config.json ./
+RUN npm ci
+
+COPY src/ ./src/
+
+RUN npm run build && npm prune --omit=dev
+
+RUN mkdir -p data uploads/avatars
+
+EXPOSE 80
+
+ENV PORT=80
+ENV NODE_ENV=production
+
+CMD ["node", "dist/main.js"]
