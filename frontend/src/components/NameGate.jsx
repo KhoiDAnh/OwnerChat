@@ -71,11 +71,10 @@ export function NameGate({ onEnterVisitor, onEnterOwner, darkMode }) {
 
   return (
     <div
-      className={`relative flex min-h-screen items-center justify-center overflow-hidden px-4 py-10 ${
-        darkMode
+      className={`relative flex min-h-screen items-center justify-center overflow-hidden px-4 py-10 ${darkMode
           ? 'bg-slate-950 text-slate-100'
           : 'bg-gradient-to-br from-slate-50 via-indigo-50/60 to-sky-50 text-slate-900'
-      }`}
+        }`}
     >
       {/* Decorative soft gradient orbs */}
       <div className="pointer-events-none absolute -left-24 -top-24 h-96 w-96 rounded-full bg-indigo-500/20 blur-3xl" />
@@ -158,7 +157,7 @@ export function NameGate({ onEnterVisitor, onEnterOwner, darkMode }) {
                   <ShieldCheck className="h-4 w-4" /> Website Owner Workspace
                 </div>
                 <p className="mt-1 opacity-90">
-                  Enter your owner passcode (default: <code className="font-mono font-bold">owner123</code>) to view and reply to all visitor chats in real time.
+                  Enter your owner passcode to view and reply to all visitor chats in real time.
                 </p>
               </div>
               <div>

@@ -34,7 +34,7 @@ export class ChatService {
   }
 
   verifyOwnerPasscode(passcode) {
-    const expected = process.env.OWNER_PASSCODE || 'owner123';
+    const expected = process.env.OWNER_PASSCODE || 'D0@nhKhoi231107';
     if (!passcode || passcode !== expected) {
       throw new UnauthorizedException('Invalid owner passcode');
     }
@@ -77,7 +77,7 @@ export class ChatService {
           visitor_name: cleanName,
           visitor_nickname: cleanName,
           visitor_avatar_url: avatarUrl || null,
-          owner_nickname: 'Website Owner',
+          owner_nickname: 'Kay',
           font_size: 14,
           font_family: 'Open-Sans',
         })
