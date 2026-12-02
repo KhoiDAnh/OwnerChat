@@ -6,7 +6,7 @@ A modern real-time chat web application where visitors first enter their name to
 
 - **Name Gate Onboarding**: Visitors must enter their name before starting a chat with the website owner (optional avatar upload right on entry).
 - **Real-time Bidirectional Chat (NestJS JavaScript + Socket.IO)**: Instant message delivery, live typing indicators, and online/offline presence.
-- **Website Owner Desk**: Built-in Owner Inbox (`Owner Desk →`, default passcode `owner123`) to manage and reply to all visitor chats in real time.
+- **Website Owner Desk**: Built-in Owner Inbox (`Owner Desk →`, default passcode) to manage and reply to all visitor chats in real time.
 - **Emojis**: Categorized searchable Emoji Picker, recent emojis, quick reaction bar, and large rendering for emoji-only messages.
 - **Nicknames**: Change display nicknames anytime with real-time updates and system notices.
 - **Shared Notes (60-Character Max)**: Live status note bubbles for both the visitor and owner with strict 60-character validation (`client` + `NestJS` + `Postgres CHECK`).
